@@ -1,0 +1,10 @@
+{
+  "name": "Absensi Siswa MTs Al Muhajirin Waihatu",
+  "description": "Sistem Absensi Siswa Modern berbasis QR Code, Barcode, & Multi-Role untuk MTs Al Muhajirin Waihatu.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

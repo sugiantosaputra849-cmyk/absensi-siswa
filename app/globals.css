@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@layer utilities {
+  @media print {
+    /* Hide non-printable UI elements */
+    header,
+    nav,
+    aside,
+    footer,
+    .no-print,
+    button,
+    input,
+    select,
+    textarea,
+    .sidebar,
+    .navbar {
+      display: none !important;
+    }
+
+    /* Clean white background for paper / PDF export */
+    html,
+    body {
+      background: #ffffff !important;
+      color: #000000 !important;
+      font-size: 11pt !important;
+      width: 100% !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      overflow: visible !important;
+    }
+
+    /* Main container expanded */
+    main {
+      padding: 0 !important;
+      margin: 0 !important;
+      max-width: 100% !important;
+      width: 100% !important;
+    }
+
+    /* Target all printable section IDs */
+    #printable-area,
+    #printable-siswa-area,
+    #printable-kelas-area,
+    #printable-gurumapel-area,
+    #printable-jadwal-area,
+    #printable-walog-area,
+    #printable-dashboard-area,
+    #printable-pengaturan-area,
+    [id^="printable-"] {
+      display: block !important;
+      visibility: visible !important;
+      width: 100% !important;
+      position: static !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      box-shadow: none !important;
+      border: none !important;
+    }
+
+    /* Page break rules */
+    tr,
+    table,
+    .card,
+    [style*="breakInside: 'avoid'"] {
+      break-inside: avoid !important;
+      page-break-inside: avoid !important;
+    }
+
+    /* Table borders and contrast for printing */
+    table {
+      width: 100% !important;
+      border-collapse: collapse !important;
+      font-size: 10pt !important;
+    }
+
+    th,
+    td {
+      border: 1px solid #cbd5e1 !important;
+      padding: 6px 8px !important;
+      color: #000000 !important;
+    }
+
+    th {
+      background-color: #047857 !important;
+      color: #ffffff !important;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.4);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(107, 114, 128, 0.7);
+}
+
